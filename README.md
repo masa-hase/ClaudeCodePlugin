@@ -9,38 +9,21 @@ Claude Codeスキルのテスト用プラグイン
 | example-test | テスト実行と結果報告 |
 | validation-check | リント、型チェック、フォーマット検証 |
 
-## 使用方法
+## インストール
 
-`.claude/config.yaml` に追加:
+`.claude/config.yaml`:
 
 ```yaml
-# ローカルパス
 skills:
-  - path: /path/to/ClaudeCodePlugin/skills
-
-# Git URL
-skills:
+  - path: /path/to/ClaudeCodePlugin/skills  # ローカル
+  # または
   - git: https://github.com/your-username/ClaudeCodePlugin.git
     path: skills
 ```
 
-## ディレクトリ構造
+## 新規スキル追加
 
-```
-ClaudeCodePlugin/
-├── README.md
-└── skills/
-    ├── example-test/
-    │   └── SKILL.md
-    └── validation-check/
-        └── SKILL.md
-```
-
-## 新規スキルの追加
-
-1. `skills/<skill-name>/SKILL.md` を作成
-2. フロントマター（name, description）を記述
-3. スキルの指示内容を記述
+`skills/<name>/SKILL.md` を作成し、フロントマター（name, description）と指示を記述
 
 ## ライセンス
 
